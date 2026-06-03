@@ -1,0 +1,49 @@
+From - Mon Jan 05 09:00:00 2026
+X-Mozilla-Status: 0001
+From: Acme Health <noreply@example.org>
+To: you@example.com
+Subject: Your Explanation of Benefits is Available Online
+Date: Mon, 05 Jan 2026 09:00:00 -0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Your EOB is ready to view.
+
+From - Mon Jan 05 09:00:00 2026
+X-Mozilla-Status: 0001
+From: billing@example.org
+To: you@example.com
+Subject: Your bill statement is ready
+Date: Mon, 05 Jan 2026 09:00:00 -0800
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1038171162176959916=="
+
+--===============1038171162176959916==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+See attached statement.
+
+--===============1038171162176959916==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="EOB-2026-01.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQgZmFrZSBlb2IgYnl0ZXMKJSVFT0YK
+
+--===============1038171162176959916==--
+
+From - Mon Jan 05 09:00:00 2026
+X-Mozilla-Status: 0009
+From: old@example.com
+To: you@example.com
+Subject: Deleted statement
+Date: Mon, 05 Jan 2026 09:00:00 -0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+this was deleted
+

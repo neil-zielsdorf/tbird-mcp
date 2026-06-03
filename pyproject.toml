@@ -1,0 +1,26 @@
+[project]
+name = "tbird-mcp"
+version = "0.1.0"
+description = "Thunderbird-aware Mail MCP — read/search the local Thunderbird mbox store and send mail via SMTP from any configured identity."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0",
+]
+
+[project.scripts]
+tbird-mcp = "tbird_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tbird_mcp"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
